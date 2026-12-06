@@ -1,2 +1,3 @@
-# EstDesc
-datasets y demas de Estadistica Descriptiva EST-113
+# Estadística Descriptiva (EST-113)
+
+Datos usados en las prácticas de la materia: `Datos-1.xlsx`.
